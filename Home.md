@@ -3,7 +3,7 @@ Welcome to the check_rbl wiki!
 
 `check_rbl` is a Nagios plugin to check if an SMTP server is blacklisted
 
-see the [INSTALL](https://github.com/matteocorti/nagios_plugins/blob/master/check_rbl/INSTALL) file for installation instructions
+see the [INSTALL](https://github.com/matteocorti/check_rbl/blob/master/INSTALL) file for installation instructions
 
 ## Usage
 
