@@ -52,7 +52,6 @@ see the [INSTALL](https://github.com/matteocorti/check_rbl/blob/master/INSTALL) 
 ## Example
 
     $ perl check_rbl -t 60 -H nagios.org  \
-     -s dnsbl.ahbl.org \
      -s cbl.abuseat.org \
      -s dnsbl.cyberlogic.net \
      -s bl.deadbeef.com \
@@ -103,7 +102,6 @@ or
 with `check_rbl.ini`
 
     [rbl]
-    server=dnsbl.ahbl.org
     server=cbl.abuseat.org
     server=dnsbl.cyberlogic.net
     server=bl.deadbeef.com
